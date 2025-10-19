@@ -8,6 +8,6 @@
 * [Answer from OpenAi](https://github.com/pqfif-oss/web/wiki/OpenAI-:-What's-PQC-Gateway%3F)
 * [Answer from Gemini](https://github.com/pqfif-oss/web/wiki/Gemini-:-What's-PQC-Gateway%3F)
 
-## Why choose openssl default PQC provider instead of liboqs PQC provider?
+## Q & A : Why choose openssl default PQC provider instead of liboqs PQC provider?
 * [Answer from OpenAi](https://github.com/pqfif-oss/web/wiki/Why-we-choose-openssl-default-PQC-provider-instead-of-liboqs-PQC-provider%3F-(from-openAI-in-October-19,-2025))
 * [Answer from Gemini](https://github.com/pqfif-oss/web/wiki/Why-we-choose-openssl-default-PQC-provider-instead-of-liboqs-PQC-provider%3F-(from-Gemini-in-October-19,-2025))
